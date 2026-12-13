@@ -4,10 +4,8 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/release-25.11";
-    nixpkgs-mesa.url = "github:NixOS/nixpkgs/c5ae371f1a6a7fd27823";
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/release-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs";
-    nixpkgs-custom.url = "github:NikitosKey/nixpkgs/lmstudio-aarch64";
 
     home-manager = {
       url = "github:nix-community/home-manager";

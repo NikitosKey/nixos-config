@@ -1,5 +1,4 @@
-NixOS Flake
--
+# NixOS Flake
 
 ...
 
